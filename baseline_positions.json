@@ -1,0 +1,502 @@
+[
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "description": "Starting position",
+    "stockfish_eval_cp": 17
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/P7/8/1PPPPPPP/RNBQKBNR b KQkq - 0 1",
+    "description": "Position after 1 moves",
+    "stockfish_eval_cp": -6
+  },
+  {
+    "fen": "rnbqkbnr/ppppp1pp/8/5p2/P7/8/1PPPPPPP/RNBQKBNR w KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": 12
+  },
+  {
+    "fen": "rnbqkbnr/ppppp1pp/8/5p2/P7/1P6/2PPPPPP/RNBQKBNR b KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": -26
+  },
+  {
+    "fen": "rnbqkbnr/1pppp1pp/p7/5p2/P7/1P6/2PPPPPP/RNBQKBNR w KQkq - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": 7
+  },
+  {
+    "fen": "rnbqkbnr/1pppp1pp/p7/5p2/P7/NP6/2PPPPPP/R1BQKBNR b KQkq - 1 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": -34
+  },
+  {
+    "fen": "rnbqkbnr/1pp1p1pp/p2p4/5p2/P7/NP6/2PPPPPP/R1BQKBNR w KQkq - 0 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": 4
+  },
+  {
+    "fen": "rnbqkbnr/1pp1p1pp/p2p4/5p2/P7/NPP5/3PPPPP/R1BQKBNR b KQkq - 0 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": -40
+  },
+  {
+    "fen": "rnbqkbnr/1pp3pp/p2pp3/5p2/P7/NPP5/3PPPPP/R1BQKBNR w KQkq - 0 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": -24
+  },
+  {
+    "fen": "rnbqkbnr/1pp3pp/p2pp3/5p2/P7/1PP5/2NPPPPP/R1BQKBNR b KQkq - 1 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": -25
+  },
+  {
+    "fen": "rnb1kbnr/1pp3pp/p2ppq2/5p2/P7/1PP5/2NPPPPP/R1BQKBNR w KQkq - 2 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": -11
+  },
+  {
+    "fen": "rnb1kbnr/1pp3pp/p2ppq2/5p2/P7/RPP5/2NPPPPP/2BQKBNR b Kkq - 3 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": -65
+  },
+  {
+    "fen": "rnb1kbnr/1pp4p/p2ppqp1/5p2/P7/RPP5/2NPPPPP/2BQKBNR w Kkq - 0 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -48
+  },
+  {
+    "fen": "rnb1kbnr/1pp4p/p2ppqp1/5p2/P1P5/RP6/2NPPPPP/2BQKBNR b Kkq - 0 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -34
+  },
+  {
+    "fen": "1nb1kbnr/rpp4p/p2ppqp1/5p2/P1P5/RP6/2NPPPPP/2BQKBNR w Kk - 1 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": 15
+  },
+  {
+    "fen": "1nb1kbnr/rpp4p/p2ppqp1/5p2/P1P5/RP5N/2NPPPPP/2BQKB1R b Kk - 2 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": 15
+  },
+  {
+    "fen": "1nb1kbnr/rpp3qp/p2pp1p1/5p2/P1P5/RP5N/2NPPPPP/2BQKB1R w Kk - 3 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": 43
+  },
+  {
+    "fen": "1nb1kbnr/rpp3qp/p2pp1p1/5p2/P1P5/1P5N/2NPPPPP/R1BQKB1R b Kk - 4 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": 22
+  },
+  {
+    "fen": "rnb1kbnr/1pp3qp/p2pp1p1/5p2/P1P5/1P5N/2NPPPPP/R1BQKB1R w Kk - 5 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": 14
+  },
+  {
+    "fen": "rnb1kbnr/1pp3qp/p2pp1p1/5p2/P1P5/1P6/2NPPPPP/R1BQKBNR b Kk - 6 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": -31
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/7P/8/PPPPPPP1/RNBQKBNR b KQkq - 0 1",
+    "description": "Position after 1 moves",
+    "stockfish_eval_cp": -6
+  },
+  {
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/7P/8/PPPPPPP1/RNBQKBNR w KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": -20
+  },
+  {
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/6PP/8/PPPPPP2/RNBQKBNR b KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": -186
+  },
+  {
+    "fen": "rnbqkbnr/pp2pppp/2p5/3p4/6PP/8/PPPPPP2/RNBQKBNR w KQkq - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": -104
+  },
+  {
+    "fen": "rnbqkbnr/pp2pppp/2p5/3p4/6PP/3P4/PPP1PP2/RNBQKBNR b KQkq - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": -215
+  },
+  {
+    "fen": "rnbq1bnr/pp1kpppp/2p5/3p4/6PP/3P4/PPP1PP2/RNBQKBNR w KQ - 1 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": 86
+  },
+  {
+    "fen": "rnbq1bnr/pp1kpppp/2p5/3p4/6PP/3P3R/PPP1PP2/RNBQKBN1 b Q - 2 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": -26
+  },
+  {
+    "fen": "rnbq1bnr/pp1kpp1p/2p5/3p2p1/6PP/3P3R/PPP1PP2/RNBQKBN1 w Q - 0 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": 229
+  },
+  {
+    "fen": "rnbq1bnr/pp1kpp1p/2p5/3p2p1/6PP/2NP3R/PPP1PP2/R1BQKBN1 b Q - 1 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": 97
+  },
+  {
+    "fen": "rnbqkbnr/pp2pp1p/2p5/3p2p1/6PP/2NP3R/PPP1PP2/R1BQKBN1 w Q - 2 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": 97
+  },
+  {
+    "fen": "rnbqkbnr/pp2pp1p/2p5/3p2p1/6PP/2NP4/PPP1PP1R/R1BQKBN1 b Q - 3 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": -17
+  },
+  {
+    "fen": "rnb1kbnr/ppq1pp1p/2p5/3p2p1/6PP/2NP4/PPP1PP1R/R1BQKBN1 w Q - 4 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -49
+  },
+  {
+    "fen": "rnb1kbnr/ppq1pp1p/2p5/3p2p1/6PP/2NP1P2/PPP1P2R/R1BQKBN1 b Q - 0 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -433
+  },
+  {
+    "fen": "rnb1k1nr/ppq1pp1p/2p4b/3p2p1/6PP/2NP1P2/PPP1P2R/R1BQKBN1 w Q - 1 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": -29
+  },
+  {
+    "fen": "rnb1k1nr/ppq1pp1p/2p4b/3p2p1/6PP/2NP1P2/PPP1P3/R1BQKBNR b Q - 2 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": -89
+  },
+  {
+    "fen": "rnb1k1nr/pp2pp1p/2p4b/3pq1p1/6PP/2NP1P2/PPP1P3/R1BQKBNR w Q - 3 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": 94
+  },
+  {
+    "fen": "rnb1k1nr/pp2pp1p/2p4b/3pq1p1/5BPP/2NP1P2/PPP1P3/R2QKBNR b Q - 4 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": -467
+  },
+  {
+    "fen": "rnb1k1nr/pp2pp1p/7b/2ppq1p1/5BPP/2NP1P2/PPP1P3/R2QKBNR w Q - 0 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": 465
+  },
+  {
+    "fen": "rnb1k1nr/pp2pp1p/7b/2ppq1p1/3P1BPP/2N2P2/PPP1P3/R2QKBNR b Q - 0 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": -274
+  },
+  {
+    "fen": "rnb1k1nr/pp2pp1p/7b/2pp2p1/3q1BPP/2N2P2/PPP1P3/R2QKBNR w Q - 0 11",
+    "description": "Position after 11 moves",
+    "stockfish_eval_cp": 65
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq - 0 1",
+    "description": "Position after 1 moves",
+    "stockfish_eval_cp": 11
+  },
+  {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/2P5/8/PP1PPPPP/RNBQKBNR w KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": -16
+  },
+  {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/2P1P3/8/PP1P1PPP/RNBQKBNR b KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": -14
+  },
+  {
+    "fen": "rnbq1bnr/ppppkppp/8/4p3/2P1P3/8/PP1P1PPP/RNBQKBNR w KQ - 1 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": 130
+  },
+  {
+    "fen": "rnbq1bnr/ppppkppp/8/4p3/2P1P3/1P6/P2P1PPP/RNBQKBNR b KQ - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": 33
+  },
+  {
+    "fen": "rnbq1bnr/pppp1ppp/5k2/4p3/2P1P3/1P6/P2P1PPP/RNBQKBNR w KQ - 1 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": 425
+  },
+  {
+    "fen": "rnbq1bnr/pppp1ppp/5k2/4p3/2P1P3/1P3N2/P2P1PPP/RNBQKB1R b KQ - 2 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": 232
+  },
+  {
+    "fen": "rnbq2nr/pppp1ppp/5k2/2b1p3/2P1P3/1P3N2/P2P1PPP/RNBQKB1R w KQ - 3 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": 250
+  },
+  {
+    "fen": "rnbq2nr/pppp1ppp/5k2/2b1p3/2P1P3/1P1B1N2/P2P1PPP/RNBQK2R b KQ - 4 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": 117
+  },
+  {
+    "fen": "rnbq3r/pppp1ppp/5k1n/2b1p3/2P1P3/1P1B1N2/P2P1PPP/RNBQK2R w KQ - 5 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": 158
+  },
+  {
+    "fen": "rnbq3r/pppp1ppp/5k1n/2b1p3/2P1P3/1P1B1N2/PB1P1PPP/RN1QK2R b KQ - 6 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": 109
+  },
+  {
+    "fen": "r1bq3r/pppp1ppp/n4k1n/2b1p3/2P1P3/1P1B1N2/PB1P1PPP/RN1QK2R w KQ - 7 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": 511
+  },
+  {
+    "fen": "r1bq3r/pppp1ppp/n4k1n/2b1N3/2P1P3/1P1B4/PB1P1PPP/RN1QK2R b KQ - 0 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": 303
+  },
+  {
+    "fen": "r1bq1b1r/pppp1ppp/n4k1n/4N3/2P1P3/1P1B4/PB1P1PPP/RN1QK2R w KQ - 1 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": 688
+  },
+  {
+    "fen": "r1bq1b1r/pppp1ppp/n4k1n/4N3/2P1P3/1PNB4/PB1P1PPP/R2QK2R b KQ - 2 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": 513
+  },
+  {
+    "fen": "r1bq1b1r/pppp1ppp/n4k2/4N3/2P1P1n1/1PNB4/PB1P1PPP/R2QK2R w KQ - 3 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": 848
+  },
+  {
+    "fen": "r1bq1b1r/pppp1ppp/n4k2/4N3/2P1P1n1/1PN5/PB1P1PPP/R2QKB1R b KQ - 4 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": 336
+  },
+  {
+    "fen": "r1bq1b1r/pppp1p1p/n4kp1/4N3/2P1P1n1/1PN5/PB1P1PPP/R2QKB1R w KQ - 0 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": 767
+  },
+  {
+    "fen": "r1bq1b1r/pppp1N1p/n4kp1/8/2P1P1n1/1PN5/PB1P1PPP/R2QKB1R b KQ - 0 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": 401
+  },
+  {
+    "fen": "r1b1qb1r/pppp1N1p/n4kp1/8/2P1P1n1/1PN5/PB1P1PPP/R2QKB1R w KQ - 1 11",
+    "description": "Position after 11 moves",
+    "stockfish_eval_cp": 576
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/7P/8/PPPPPPP1/RNBQKBNR b KQkq - 0 1",
+    "description": "Position after 1 moves",
+    "stockfish_eval_cp": -20
+  },
+  {
+    "fen": "rnbqkbnr/ppppp1pp/5p2/8/7P/8/PPPPPPP1/RNBQKBNR w KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": 47
+  },
+  {
+    "fen": "rnbqkbnr/ppppp1pp/5p2/8/2P4P/8/PP1PPPP1/RNBQKBNR b KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": 31
+  },
+  {
+    "fen": "r1bqkbnr/ppppp1pp/2n2p2/8/2P4P/8/PP1PPPP1/RNBQKBNR w KQkq - 1 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": 50
+  },
+  {
+    "fen": "r1bqkbnr/ppppp1pp/2n2p2/8/2P4P/1P6/P2PPPP1/RNBQKBNR b KQkq - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": 1
+  },
+  {
+    "fen": "r1bqkbnr/ppp1p1pp/2np1p2/8/2P4P/1P6/P2PPPP1/RNBQKBNR w KQkq - 0 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": 43
+  },
+  {
+    "fen": "r1bqkbnr/ppp1p1pp/2np1p2/8/2P4P/1P6/P1QPPPP1/RNB1KBNR b KQkq - 1 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": -2
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pnp1p2/8/2P4P/1P6/P1QPPPP1/RNB1KBNR w KQkq - 0 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": 68
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pnp1p2/8/2P4P/1PQ5/P2PPPP1/RNB1KBNR b KQkq - 1 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": -4
+  },
+  {
+    "fen": "r2qkbnr/p1p1p1pp/1pnp1p2/5b2/2P4P/1PQ5/P2PPPP1/RNB1KBNR w KQkq - 2 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": 40
+  },
+  {
+    "fen": "r2qkbnr/p1p1p1pp/1pnp1p2/5b2/2P2P1P/1PQ5/P2PP1P1/RNB1KBNR b KQkq - 0 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": 2
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pnp1p2/8/2P2P1P/1PQ5/P2PP1P1/RNB1KBNR w KQkq - 1 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": 32
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pnp1p2/8/2P2P1P/1P5Q/P2PP1P1/RNB1KBNR b KQkq - 2 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -301
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pn2p2/3p4/2P2P1P/1P5Q/P2PP1P1/RNB1KBNR w KQkq - 0 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": -51
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pn2p2/3p4/P1P2P1P/1P5Q/3PP1P1/RNB1KBNR b KQkq - 0 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": -375
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1p3p2/3p4/PnP2P1P/1P5Q/3PP1P1/RNB1KBNR w KQkq - 1 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": -205
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1p3p2/3p4/PnP2P1P/1P5Q/1B1PP1P1/RN2KBNR b KQkq - 2 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": -272
+  },
+  {
+    "fen": "r1bqkbnr/p1p1p1pp/1pn2p2/3p4/P1P2P1P/1P5Q/1B1PP1P1/RN2KBNR w KQkq - 3 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": 2
+  },
+  {
+    "fen": "r1bqkbnr/p1pQp1pp/1pn2p2/3p4/P1P2P1P/1P6/1B1PP1P1/RN2KBNR b KQkq - 4 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": -496
+  },
+  {
+    "fen": "r1b1kbnr/p1pqp1pp/1pn2p2/3p4/P1P2P1P/1P6/1B1PP1P1/RN2KBNR w KQkq - 0 11",
+    "description": "Position after 11 moves",
+    "stockfish_eval_cp": -497
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "description": "Position after 1 moves",
+    "stockfish_eval_cp": 27
+  },
+  {
+    "fen": "rnbqkbnr/p1pppppp/1p6/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": 71
+  },
+  {
+    "fen": "rnbqkbnr/p1pppppp/1p6/8/4P1Q1/8/PPPP1PPP/RNB1KBNR b KQkq - 1 2",
+    "description": "Position after 2 moves",
+    "stockfish_eval_cp": -6
+  },
+  {
+    "fen": "rnbqkbnr/p2ppppp/1p6/2p5/4P1Q1/8/PPPP1PPP/RNB1KBNR w KQkq - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": 22
+  },
+  {
+    "fen": "rnbqkbnr/p2ppppp/1p6/2p5/3PP1Q1/8/PPP2PPP/RNB1KBNR b KQkq - 0 3",
+    "description": "Position after 3 moves",
+    "stockfish_eval_cp": -46
+  },
+  {
+    "fen": "rnb1kbnr/p1qppppp/1p6/2p5/3PP1Q1/8/PPP2PPP/RNB1KBNR w KQkq - 1 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": 58
+  },
+  {
+    "fen": "rnb1kbnr/p1qppppp/1p6/2p5/3PP1Q1/6P1/PPP2P1P/RNB1KBNR b KQkq - 0 4",
+    "description": "Position after 4 moves",
+    "stockfish_eval_cp": -86
+  },
+  {
+    "fen": "rnb1kb1r/p1qppppp/1p5n/2p5/3PP1Q1/6P1/PPP2P1P/RNB1KBNR w KQkq - 1 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": 63
+  },
+  {
+    "fen": "rnb1kb1r/p1qppppp/1p5n/2p5/3PP1Q1/2N3P1/PPP2P1P/R1B1KBNR b KQkq - 2 5",
+    "description": "Position after 5 moves",
+    "stockfish_eval_cp": -403
+  },
+  {
+    "fen": "rnb1kb1r/p1qppppp/1p6/2p5/3PP1n1/2N3P1/PPP2P1P/R1B1KBNR w KQkq - 0 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": -403
+  },
+  {
+    "fen": "rnb1kb1r/p1qppppp/1p6/2p5/N2PP1n1/6P1/PPP2P1P/R1B1KBNR b KQkq - 1 6",
+    "description": "Position after 6 moves",
+    "stockfish_eval_cp": -536
+  },
+  {
+    "fen": "r1b1kb1r/p1qppppp/1pn5/2p5/N2PP1n1/6P1/PPP2P1P/R1B1KBNR w KQkq - 2 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -645
+  },
+  {
+    "fen": "r1b1kb1r/p1qppppp/1pn5/2p5/N2PP1nP/6P1/PPP2P2/R1B1KBNR b KQkq - 0 7",
+    "description": "Position after 7 moves",
+    "stockfish_eval_cp": -608
+  },
+  {
+    "fen": "r1b1kb1r/p1qppp1p/1pn3p1/2p5/N2PP1nP/6P1/PPP2P2/R1B1KBNR w KQkq - 0 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": -709
+  },
+  {
+    "fen": "r1b1kb1r/p1qppp1p/1pn3p1/2p5/N2PP1nP/6P1/PPP1NP2/R1B1KB1R b KQkq - 1 8",
+    "description": "Position after 8 moves",
+    "stockfish_eval_cp": -575
+  },
+  {
+    "fen": "r1b1kb1r/p1qpp2p/1pn2pp1/2p5/N2PP1nP/6P1/PPP1NP2/R1B1KB1R w KQkq - 0 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": -732
+  },
+  {
+    "fen": "r1b1kb1r/p1qpp2p/1pn2pp1/2p5/N2PP1nP/5PP1/PPP1N3/R1B1KB1R b KQkq - 0 9",
+    "description": "Position after 9 moves",
+    "stockfish_eval_cp": -590
+  },
+  {
+    "fen": "r1b1kb1r/p1qpp2p/1pn2pp1/2p5/N2PP2P/5PP1/PPP1N2n/R1B1KB1R w KQkq - 1 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": -674
+  },
+  {
+    "fen": "r1b1kb1r/p1qpp2p/1pn2pp1/2p5/N2PP2P/5PP1/PPPKN2n/R1B2B1R b kq - 2 10",
+    "description": "Position after 10 moves",
+    "stockfish_eval_cp": -770
+  },
+  {
+    "fen": "r1b1kb1r/p1qpp2p/1pn2pp1/2p5/N2PP1nP/5PP1/PPPKN3/R1B2B1R w kq - 3 11",
+    "description": "Position after 11 moves",
+    "stockfish_eval_cp": -753
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:official-stockfish.github.io)",
+      "Bash(uv init:*)",
+      "Bash(uv add:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Read(//tmp/nnue-pytorch-temp/**)",
+      "Read(//private/tmp/nnue-pytorch-temp/model/**)",
+      "Bash(uv run pytest:*)",
+      "Bash(python3:*)",
+      "Bash(uv run:*)",
+      "Bash(echo:*)",
+      "Bash(stockfish:*)",
+      "Bash(shasum:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
